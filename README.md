@@ -11,7 +11,7 @@
 ---
 
 ## 🌌 The Origin
-Back in 2024, **Aneek** and **Spandan** were just online friends bonding over a shared frustration: the digital market was flawed, and we wanted to rebel against its cookie-cutter standards. In 2025, instead of taking the standard Upwork or Fiverr route, we joined a freelance agency. We spent that year in the trenches working as freelancers, building websites for clients, and laying the technical groundwork. Today, that mutual defiance has evolved into **Endrohex**—a raw, direct peer-to-peer independent web studio.
+Back in 2024, **Aneek** and **Spandan** were just online friends bonding over a shared frustration: the digital market was flawed, and we wanted to rebel against its cookie-cutter standards. In 2025, instead of taking the standard Upwork or Fiverr route, we joined a freelance agency. We spent that year in the trenches working as freelancers, building websites for clients, and laying the technical groundwork. Today, that mutual defiance has evolved into **Endrohex**,a raw, direct peer-to-peer independent web studio.
 
 ---
 
